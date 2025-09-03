@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  redis-like-server:
+    build: .
+    ports:
+      - "6379:6379"
+    volumes:
+      - ./src:/app/src
+      - ./tests:/app/tests
